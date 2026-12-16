@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>解压玩具 · iPhone</title>
+<link rel="icon" href="art/tray-00.webp">
+<style>
+html,body{margin:0;overflow:hidden;background:#fffefc}
+iframe{position:absolute;left:50%;top:50%;width:402px;height:874px;border:0;transform:translate(-50%,-50%) scale(var(--fit,1))}
+</style>
+<script>
+const phone=matchMedia('(max-width: 600px), (pointer: coarse) and (max-height: 600px)')
+const url='game.html'+location.search+location.hash
+if(phone.matches)location.replace(url)
+else {
+ const fit=()=>document.documentElement.style.setProperty('--fit',Math.min(1,innerWidth/402,innerHeight/874))
+ fit()
+ addEventListener('resize',fit)
+ addEventListener('DOMContentLoaded',()=>{
+ const frame=document.createElement('iframe')
+ frame.title='解压玩具'
+ frame.allowFullscreen=true
+ frame.src=url
+ document.body.append(frame)
+ })
+}
+</script><body></body></html>
