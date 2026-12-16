@@ -4,7 +4,7 @@
   const by=id=>document.getElementById(id);
   // Keep the original SVG until the sprite loads. Unlike a canvas, an image
   // can be decoded again after WebKit discards its backing store.
-  for (const id of ["play","looks"]) {
+  for (const id of ["play","looks","reset"]) {
     const button=by(id), clip=document.createElement("span"), image=new Image();
     clip.className="controlArt";
     clip.setAttribute("aria-hidden","true");

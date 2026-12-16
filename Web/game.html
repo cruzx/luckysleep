@@ -36,7 +36,8 @@ body[data-mode="3"] main .tools.south,
 body[data-mode="3"] main .south :is(#looks,#play) {
   display:flex!important;visibility:visible!important;opacity:1!important;pointer-events:auto!important;z-index:4
 }
-main .south :is(#play,#looks).artReady {
+main .south #reset {order:-2}
+main .south :is(#play,#looks,#reset).artReady {
   background:none!important;box-shadow:none!important;align-items:center;justify-content:center
 }
 .south .artReady > svg, .south button:not(.artReady) > .controlArt { display:none }
@@ -44,6 +45,8 @@ main .south :is(#play,#looks).artReady {
   display:block;overflow:hidden;width:83%;height:83%;pointer-events:none;
   filter:drop-shadow(0 3px 2px #0b102677)
 }
+#reset .controlArt { width:86%;height:86% }
+#reset .controlArt img { transform:translate(-50%,-50%) }
 #looks .controlArt { width:92%;height:92% }
 #play[aria-pressed=true] .controlArt { width:75%;height:75% }
 .controlArt img { display:block;width:400%;height:400%;max-width:none;transform:translate(-75%,-50%) }
