@@ -183,7 +183,7 @@ private final class NatureAudio: NSObject, ObservableObject {
         enableRemote()
         let names = chinese ? ["小雨","大雨","河流","雷声","白噪音"] : ["Drizzle","Rain","River","Thunder","White noise"]
         info.nowPlayingInfo = [MPMediaItemPropertyTitle:active.sorted().map { names[$0] }.joined(separator:" · "),
-            MPMediaItemPropertyArtist:"LuckySleep",MPNowPlayingInfoPropertyIsLiveStream:true,
+            MPMediaItemPropertyArtist:chinese ? "niie解压" : "niie",MPNowPlayingInfoPropertyIsLiveStream:true,
             MPNowPlayingInfoPropertyPlaybackRate:playing ? 1.0 : 0.0]
     }
     override init() {

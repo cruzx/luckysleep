@@ -30,7 +30,7 @@ play:"循环播放花园音乐",pause:"暂停音乐",repeat:"循环播放",on:"�
 const root = document.documentElement;
 const lang = window.appLanguage || (navigator.language.startsWith("zh") ? "zh" : "en");
 root.lang = lang;
-document.title = lang === "zh" ? "解压玩具" : "LuckySleep";
+document.title = lang === "zh" ? "niie解压" : "niie";
 window.addEventListener("DOMContentLoaded", () => {
   if (lang !== "zh") return;
   const labels = {"How to play and progress":"玩法与进度","Choose a finish":"挑款装扮","Choose a finish (C)":"挑款装扮 (C)","Wind the music box":"给音乐盒上发条","Zoom":"缩放","Zoom out":"缩小","Zoom in":"放大","Fit toy":"适应屏幕","Back":"返回","Close":"关闭","Choose a toy":"挑个玩具","Focus mode":"专注模式","Focus mode (F)":"专注模式 (F)","Sound":"声音","Mute (M)":"静音 (M)","Refill the petals":"补满花瓣","Refill the petals (R)":"补满花瓣 (R)"};

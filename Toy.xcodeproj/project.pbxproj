@@ -1,18 +1,24 @@
 // !$*UTF8*$!
 {archiveVersion=1;objectVersion=56;objects={
-A={isa=PBXProject;buildConfigurationList=B;compatibilityVersion="Xcode 14.0";mainGroup=C;targets=(D,);};
-B={isa=XCConfigurationList;buildConfigurations=(E,);defaultConfigurationName=Debug;};
-C={isa=PBXGroup;children=(F,G,H,O,);sourceTree="<group>";};
+A={isa=PBXProject;developmentRegion=en;knownRegions=(en,"zh-Hans",Base,);buildConfigurationList=B;compatibilityVersion="Xcode 14.0";mainGroup=C;targets=(D,);};
+B={isa=XCConfigurationList;buildConfigurations=(E,V,);defaultConfigurationName=Debug;};
+C={isa=PBXGroup;children=(F,G,H,O,Q,);sourceTree="<group>";};
 D={isa=PBXNativeTarget;buildConfigurationList=I;buildPhases=(J,K,);name=Toy;productReference=H;productType="com.apple.product-type.application";};
 E={isa=XCBuildConfiguration;name=Debug;buildSettings={SDKROOT=iphoneos;IPHONEOS_DEPLOYMENT_TARGET=16.0;SWIFT_VERSION=5.0;};};
 F={isa=PBXFileReference;path=App.swift;lastKnownFileType=sourcecode.swift;sourceTree="<group>";};
 G={isa=PBXFileReference;path=Web;lastKnownFileType=folder;sourceTree="<group>";};
 H={isa=PBXFileReference;path=Toy.app;explicitFileType=wrapper.application;sourceTree=BUILT_PRODUCTS_DIR;};
-I={isa=XCConfigurationList;buildConfigurations=(L,);defaultConfigurationName=Debug;};
+I={isa=XCConfigurationList;buildConfigurations=(L,W,);defaultConfigurationName=Debug;};
 J={isa=PBXSourcesBuildPhase;files=(M,);};
-K={isa=PBXResourcesBuildPhase;files=(N,P,);};
+K={isa=PBXResourcesBuildPhase;files=(N,P,U,);};
 M={isa=PBXBuildFile;fileRef=F;};
 N={isa=PBXBuildFile;fileRef=G;};
-O={isa=PBXFileReference;path="Icon@3x.png";lastKnownFileType=image.png;sourceTree="<group>";};P={isa=PBXBuildFile;fileRef=O;};
-L={isa=XCBuildConfiguration;name=Debug;buildSettings={PRODUCT_NAME=Toy;PRODUCT_BUNDLE_IDENTIFIER=com.cruzx.luckysleep;CODE_SIGN_STYLE=Automatic;GENERATE_INFOPLIST_FILE=YES;INFOPLIST_FILE=Info.plist;INFOPLIST_KEY_UILaunchScreen_Generation=YES;INFOPLIST_KEY_UISupportedInterfaceOrientations=UIInterfaceOrientationPortrait;TARGETED_DEVICE_FAMILY=1;MARKETING_VERSION=1.0;CURRENT_PROJECT_VERSION=1;};};
+O={isa=PBXFileReference;path=Assets.xcassets;lastKnownFileType=folder.assetcatalog;sourceTree="<group>";};P={isa=PBXBuildFile;fileRef=O;};
+L={isa=XCBuildConfiguration;name=Debug;buildSettings={PRODUCT_NAME=Toy;ASSETCATALOG_COMPILER_APPICON_NAME=AppIcon;DEVELOPMENT_TEAM=SZU26G5RUX;ALWAYS_SEARCH_USER_PATHS=NO;PRODUCT_BUNDLE_IDENTIFIER=com.cruzx.luckysleep;CODE_SIGN_STYLE=Automatic;GENERATE_INFOPLIST_FILE=YES;INFOPLIST_FILE=Info.plist;INFOPLIST_KEY_UILaunchScreen_Generation=YES;INFOPLIST_KEY_UISupportedInterfaceOrientations=UIInterfaceOrientationPortrait;TARGETED_DEVICE_FAMILY=1;MARKETING_VERSION=1.0;CURRENT_PROJECT_VERSION=2;};};
+Q={isa=PBXVariantGroup;children=(R,S,);name=InfoPlist.strings;sourceTree="<group>";};
+R={isa=PBXFileReference;lastKnownFileType=text.plist.strings;name=en;path=en.lproj/InfoPlist.strings;sourceTree="<group>";};
+S={isa=PBXFileReference;lastKnownFileType=text.plist.strings;name="zh-Hans";path="zh-Hans.lproj/InfoPlist.strings";sourceTree="<group>";};
+U={isa=PBXBuildFile;fileRef=Q;};
+V={isa=XCBuildConfiguration;name=Release;buildSettings={DEBUG_INFORMATION_FORMAT="dwarf-with-dsym";SWIFT_OPTIMIZATION_LEVEL="-O";SDKROOT=iphoneos;IPHONEOS_DEPLOYMENT_TARGET=16.0;SWIFT_VERSION=5.0;};};
+W={isa=XCBuildConfiguration;name=Release;buildSettings={DEBUG_INFORMATION_FORMAT="dwarf-with-dsym";SWIFT_OPTIMIZATION_LEVEL="-O";PRODUCT_NAME=Toy;ASSETCATALOG_COMPILER_APPICON_NAME=AppIcon;DEVELOPMENT_TEAM=SZU26G5RUX;ALWAYS_SEARCH_USER_PATHS=NO;PRODUCT_BUNDLE_IDENTIFIER=com.cruzx.luckysleep;CODE_SIGN_STYLE=Automatic;GENERATE_INFOPLIST_FILE=YES;INFOPLIST_FILE=Info.plist;INFOPLIST_KEY_UILaunchScreen_Generation=YES;INFOPLIST_KEY_UISupportedInterfaceOrientations=UIInterfaceOrientationPortrait;TARGETED_DEVICE_FAMILY=1;MARKETING_VERSION=1.0;CURRENT_PROJECT_VERSION=2;};};
 };rootObject=A;}
